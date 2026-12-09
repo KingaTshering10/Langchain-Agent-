@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="248" viewBox="0 0 960 248" role="img" aria-labelledby="title desc">
+  <title id="title">LangChain Agent Demos</title>
+  <desc id="desc">Azure OpenAI demos for travel compliance and support tickets</desc>
+  <defs>
+    <linearGradient id="background" x2="1" y2="1">
+      <stop stop-color="#101a30"/>
+      <stop offset="1" stop-color="#103b40"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#76dfd5" stroke-opacity=".12"/>
+    </pattern>
+    <clipPath id="frame"><rect width="960" height="248" rx="24"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="960" height="248" fill="url(#background)"/>
+    <rect x="600" width="360" height="248" fill="url(#grid)"/>
+    <path d="M707 124h42m52 0h27l31-46h29m-60 46 31 46h29" fill="none" stroke="#70ead8" stroke-width="3"/>
+    <rect x="749" y="99" width="52" height="50" rx="12" fill="#76efdd"/>
+    <circle cx="707" cy="124" r="10" fill="#193942" stroke="#76efdd" stroke-width="3"/>
+    <circle cx="888" cy="78" r="10" fill="#193942" stroke="#76efdd" stroke-width="3"/>
+    <circle cx="888" cy="170" r="10" fill="#193942" stroke="#76efdd" stroke-width="3"/>
+    <path d="m771 112-8 12 8 12m8-24 8 12-8 12" fill="none" stroke="#12323b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="52" y="62" width="44" height="4" rx="2" fill="#76efdd"/>
+    <text x="50" y="125" fill="#f4fbff" font-family="system-ui, sans-serif" font-weight="700" font-size="53">LangChain Agent Demos</text>
+    <text x="53" y="166" fill="#c1e0ea" font-family="system-ui, sans-serif" font-size="22">Travel compliance and support tickets with Azure OpenAI</text>
+  </g>
+</svg>
