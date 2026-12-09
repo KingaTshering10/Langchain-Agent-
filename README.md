@@ -1,16 +1,35 @@
-# LangChain Agent Demos
+<p align="center">
+  <img src="docs/readme-banner.svg" alt="LangChain Agent Demos" width="960">
+</p>
 
-**Review a travel claim in Streamlit or turn a support request into a ticket from your terminal.**
-
-[Quick start](#quick-start) · [Travel compliance](#travel-compliance) · [Support tickets](#support-tickets) · [Tool notebook](#tool-notebook)
+<p align="center">
+  <a href="#quick-start"><strong>Quick start</strong></a> ·
+  <a href="#travel-compliance">Travel compliance</a> ·
+  <a href="#support-tickets">Support tickets</a> ·
+  <a href="#tool-notebook">Tool notebook</a>
+</p>
 
 ---
 
-| Demo | What you can try | Entry point |
-| --- | --- | --- |
-| **Travel compliance** | Compare a fictional expense claim with policy limits and inspect the agent’s tool calls. | [`app.py`](app.py) |
-| **Support tickets** | Give the assistant an issue and a demo email address, then open the generated ticket. | [`5support-ticket-agent.py`](5support-ticket-agent.py) |
-| **Tool notebook** | Explore how LangChain connects Azure OpenAI to file, Python, and search tools. | [`agents_tools.ipynb`](agents_tools.ipynb) |
+<table>
+  <tr>
+    <td width="33%">
+      <strong>✈️ Travel compliance</strong>
+      <p>Review a fictional expense claim and inspect the agent’s tool calls in Streamlit.</p>
+      <a href="app.py">View the app →</a>
+    </td>
+    <td width="33%">
+      <strong>🎫 Support tickets</strong>
+      <p>Describe an issue in the terminal and open the ticket the assistant creates.</p>
+      <a href="5support-ticket-agent.py">View the script →</a>
+    </td>
+    <td width="34%">
+      <strong>📓 Tool notebook</strong>
+      <p>Walk through Azure OpenAI setup and experiment with Python, file, and search tools.</p>
+      <a href="agents_tools.ipynb">Open the notebook →</a>
+    </td>
+  </tr>
+</table>
 
 ## Quick start
 
@@ -37,7 +56,11 @@ streamlit run app.py
 
 > Read `travel_policy.txt` and `employee_claim_TR1001.txt`. Determine whether the claim is compliant.
 
-The fictional claim lists **BTN 1,250** in meals against a **BTN 1,000** daily cap. The expected finding is a **BTN 250** excess. Expand **Tool Calls** in Streamlit to see which tools the model invoked.
+| Meals claimed | Daily cap | Expected finding |
+| ---: | ---: | ---: |
+| BTN 1,250 | BTN 1,000 | **BTN 250 over the cap** |
+
+Expand **Tool Calls** in Streamlit to see which tools the model invoked.
 
 ```mermaid
 flowchart TD
