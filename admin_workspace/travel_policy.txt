@@ -1,0 +1,3 @@
+Fictional travel policy for this demo
+
+Meal reimbursement is capped at BTN 1,000 per day. Hotel reimbursement is capped at BTN 3,000 per night. Receipts are required for both categories.

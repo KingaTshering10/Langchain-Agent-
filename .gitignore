@@ -1,0 +1,10 @@
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+admin_workspace/*
+!admin_workspace/travel_policy.txt
+!admin_workspace/employee_claim_TR1001.txt

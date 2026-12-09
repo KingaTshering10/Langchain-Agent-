@@ -1,0 +1,11 @@
+# Built-in experimental tool (PythonREPLTool)
+langchain-experimental==0.4.2
+# DuckDuckGoSearchRun imports `ddgs`; installing the old name will fail at run time.
+ddgs==9.16.0
+langchain==1.4.4
+langchain-community
+langchain-openai
+openai
+pydantic
+python-dotenv
+streamlit

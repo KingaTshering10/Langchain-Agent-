@@ -1,0 +1,8 @@
+"Read travel_policy.txt and employee_claim_TR1001.txt. Determine whether the claim is compliant."
+
+"Generate a policy_violation_report.txt for employee_claim_TR1001.txt."
+
+"Generate an executive_compliance_brief.txt summarizing all travel claim exceptions."
+
+"Compare our hotel allowance policy with industry benchmarks and generate policy_improvement_recommendations.txt."
+`

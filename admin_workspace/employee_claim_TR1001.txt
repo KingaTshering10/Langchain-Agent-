@@ -1,0 +1,7 @@
+Fictional employee claim for this demo
+
+Claim ID: TR1001
+Traveler: Demo employee
+Duration: One day and one night
+Meals: BTN 1,250 (receipt attached for demo purposes)
+Hotel: BTN 2,500 (receipt attached for demo purposes)
